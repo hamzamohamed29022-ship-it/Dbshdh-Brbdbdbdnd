@@ -1,0 +1,6 @@
+{
+  "name": "Hypertrophy Coach",
+  "description": "Offline-first hypertrophy training, progression engine, volume analytics, recovery tracking, V-Taper proportions, and program simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
